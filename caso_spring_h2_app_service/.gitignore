@@ -1,5 +1,6 @@
 contatosdb
 contatosdb.mv.db
+contatosdb.trace.db
 node_modules
 HELP.md
 target/
