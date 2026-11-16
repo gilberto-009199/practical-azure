@@ -1,4 +1,4 @@
-# Subir no Azure 
+# Subir no Azure  App Service RUNTIME
 
 Adicionar plugins no pom.xml
 
@@ -66,3 +66,32 @@ mvn install azure-webapp:deploy
 ```
 
 
+# Subir no Azure  App Service container
+
+
+Rodar o build para gerar o *.jar
+
+```shell
+mvn install
+```
+
+
+Rodar para criar uma imagem local
+
+```shell
+docker build -t caso-uso-app-spring-h2-container .
+```
+
+
+Cadastro a intancia do registry ""
+
+```bash
+az acr login --name casousoappspringh2container --expose-token
+```
+
+Enviar essa imagem apra o Registry
+
+```bash
+docker tag caso-uso-app-spring-h2-container casousoappspringh2container.azurecr.io/caso-uso-app-spring-h2-container
+docker push casousoappspringh2container.azurecr.io/caso-uso-app-spring-h2-container
+```
