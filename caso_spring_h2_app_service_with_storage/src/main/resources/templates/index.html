@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galeria de fotos</title>
+    <link rel="stylesheet" th:href="@{/photos.css}">
+    <script defer th:src="@{/photos.js}"></script>
+</head>
+<body>
+<nav aria-label="Tipo de upload">
+    <button type="button" class="upload-mode" data-mode="api" aria-pressed="true">Upload pela API</button>
+    <button type="button" class="upload-mode" data-mode="direct" aria-pressed="false">Upload direto ao Azure</button>
+</nav>
+<main>
+    <h1>Galeria de fotos</h1>
+    <h2 id="upload-title">Upload pela API</h2>
+    <form id="photo-form" enctype="multipart/form-data">
+        <label for="description">Descrição</label>
+        <input id="description" name="description" required minlength="3" maxlength="255">
+        <label for="file">Foto JPG ou PNG (até 10 MB)</label>
+        <input id="file" name="file" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png" required>
+        <button type="submit">Cadastrar foto</button>
+    </form>
+    <p id="message" role="status" aria-live="polite"></p>
+    <h2>Fotos cadastradas</h2>
+    <p id="empty" hidden>Nenhuma foto cadastrada.</p>
+    <div id="photos" class="grid"></div>
+</main>
+</body>
+</html>

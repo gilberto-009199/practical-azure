@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "CasoSpringH2AppServiceWithStorageApplication",
+            "request": "launch",
+            "mainClass": "com.gilberto009199.azure.caso_spring_h2_app_service_with_storage.CasoSpringH2AppServiceWithStorageApplication",
+            "projectName": "com.gilberto009199.azure-caso_spring_h2_app_service_with_storage"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-CasoSpringH2AppServiceApplication<caso_spring_h2_app_service>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.gilberto009199.azure.caso_spring_h2_app_service.CasoSpringH2AppServiceApplication",
+            "projectName": "caso_spring_h2_app_service",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

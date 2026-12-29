@@ -1,0 +1,23 @@
+spring:
+  config:
+    import: "optional:file:.env[.properties]"
+  application:
+    name: caso_spring_h2_app_service_with_storage
+  datasource:
+    url: jdbc:h2:mem:photosdb;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
+
+azure:
+  storage:
+    application-connection-string: ${AZURE_STORAGE_APPLICATION_CONNECTION_STRING:}
+    direct-upload-connection-string: ${AZURE_STORAGE_DIRECT_UPLOAD_CONNECTION_STRING:}
+    container-name: ${AZURE_STORAGE_CONTAINER_NAME:fotos}

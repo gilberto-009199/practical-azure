@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f5f8; color: #1d2733; font: 16px system-ui, sans-serif; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem; padding: 1rem; background: #24364b; }
+nav button { border: 1px solid #fff; background: transparent; color: white; border-radius: .3rem; }
+nav button[aria-pressed="true"] { background: white; color: #24364b; }
+main { max-width: 1050px; margin: auto; padding: 2rem 1rem; }
+form { display: grid; gap: .6rem; max-width: 520px; background: white; padding: 1.25rem; border-radius: .5rem; }
+input, button { font: inherit; padding: .6rem; }
+button { cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
+.photo { background: white; border-radius: .5rem; padding: .75rem; overflow-wrap: anywhere; }
+.photo img { width: 100%; height: 180px; object-fit: cover; background: #eee; }
+.actions { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+#message { min-height: 1.5em; }
