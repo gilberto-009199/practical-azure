@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f5f8; color: #1d2733; font: 16px system-ui, sans-serif; }
+main { max-width: 640px; margin: auto; padding: 2rem 1rem; }
+#messages { height: 55vh; overflow-y: auto; list-style: none; padding: .75rem; background: white; border-radius: .5rem; }
+#messages li { margin-bottom: .75rem; overflow-wrap: anywhere; }
+#messages time { margin-left: .5rem; color: #6b7785; font-size: .8rem; }
+#messages p { margin: .2rem 0 0; }
+form { display: grid; gap: .5rem; }
+input, button { font: inherit; padding: .6rem; }
+button { cursor: pointer; }
+#error { color: #b00020; min-height: 1.5em; }

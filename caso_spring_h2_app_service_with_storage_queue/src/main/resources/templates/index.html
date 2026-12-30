@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chat geral</title>
+    <link rel="stylesheet" th:href="@{/chat.css}">
+    <script defer th:src="@{/chat.js}"></script>
+</head>
+<body>
+<main>
+    <h1>Chat geral</h1>
+    <p id="connection" role="status">Conectando...</p>
+    <ul id="messages" aria-live="polite"></ul>
+    <form id="chat-form">
+        <label for="username">Seu nome</label>
+        <input id="username" name="username" required maxlength="80" autocomplete="nickname">
+        <label for="message">Mensagem</label>
+        <input id="message" name="message" required maxlength="2000" autocomplete="off">
+        <button type="submit">Enviar</button>
+    </form>
+    <p id="error" role="alert"></p>
+</main>
+</body>
+</html>
